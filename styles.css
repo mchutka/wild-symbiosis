@@ -1,0 +1,124 @@
+:root {
+  --ink: #101a13;
+  --deep: #0c1710;
+  --forest: #14271b;
+  --cream: #f3efe3;
+  --paper: #e9e2d1;
+  --gold: #bd7c21;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: "DM Sans", Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { font-family: "Italiana", Georgia, serif; font-weight: 400; }
+.eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .25em; font-size: 11px; font-weight: 600; }
+
+.site-header { height: 88px; background: var(--deep); color: var(--cream); padding: 0 5vw; display: flex; align-items: center; justify-content: space-between; }
+.logo { display: flex; align-items: center; gap: 13px; text-transform: uppercase; letter-spacing: .13em; font-size: 13px; }
+.logo b { width: 40px; height: 40px; border: 1px solid #73816c; border-radius: 50%; display: grid; place-items: center; font-family: "Italiana", Georgia, serif; font-size: 22px; }
+.logo em { display: block; color: var(--gold); font-style: normal; font-size: 10px; letter-spacing: .3em; }
+nav { display: flex; align-items: center; gap: 34px; font-size: 11px; text-transform: uppercase; letter-spacing: .12em; }
+.outline { border: 1px solid #8b6a37; padding: 13px 20px; }
+
+.hero { min-height: calc(100vh - 88px); background: var(--deep); color: var(--cream); display: grid; grid-template-columns: 47% 53%; overflow: hidden; }
+.hero-copy { padding: 9vh 4vw 6vh 7.5vw; display: flex; flex-direction: column; justify-content: center; }
+.hero h1 { font-size: clamp(56px, 6vw, 100px); line-height: .93; letter-spacing: -.03em; margin: 24px 0 34px; }
+.hero h1 i, .intro i { color: #c5a66d; }
+.lede { max-width: 540px; color: #aeb9af; font-size: 17px; line-height: 1.8; }
+.actions { display: flex; align-items: center; gap: 32px; margin-top: 20px; }
+.button { background: var(--gold); color: #fff7e8; padding: 17px 24px; text-transform: uppercase; letter-spacing: .15em; font-size: 10px; }
+.text-link { border-bottom: 1px solid #667267; padding-bottom: 6px; text-transform: uppercase; letter-spacing: .13em; font-size: 10px; }
+.motto { margin-top: auto; color: #778177; text-transform: uppercase; letter-spacing: .28em; font-size: 9px; }
+.motto span { color: var(--gold); margin: 0 5px; }
+.hero-image { position: relative; min-height: 700px; overflow: hidden; }
+.hero-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--deep), transparent 30%); }
+.hero-image img { height: 100%; object-fit: cover; filter: saturate(.72); }
+.image-frame { position: absolute; z-index: 2; inset: 6%; border: 1px solid #c9b48355; }
+.location { position: absolute; z-index: 3; right: 9%; bottom: 8%; font-family: "Italiana", Georgia, serif; font-size: 24px; color: white; }
+.location small { display: block; font-family: "DM Sans", Arial, sans-serif; font-size: 8px; text-transform: uppercase; letter-spacing: .2em; color: #bbb; }
+
+.section { padding: 110px 7.5vw; }
+.intro { text-align: center; padding: 110px 15vw; background: var(--paper); }
+.intro h2 { font-size: clamp(34px, 4.1vw, 62px); line-height: 1.25; max-width: 1050px; margin: 25px auto 0; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 54px; }
+.section-heading h2, .about h2, .learning h2, .faq h2, .booking h2 { font-size: clamp(48px, 5vw, 76px); margin: 12px 0; }
+.section-heading > p { max-width: 420px; line-height: 1.8; color: #5b645b; }
+
+.tour-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.tour-card { background: #e3ddcd; padding: 34px; min-height: 420px; display: flex; flex-direction: column; border-top: 2px solid transparent; transition: transform .2s, border-color .2s; }
+.tour-card:hover { transform: translateY(-7px); border-color: var(--gold); }
+.number { color: #898b81; font-size: 10px; letter-spacing: .2em; }
+.mushroom { color: var(--gold); font-size: 44px; margin: 46px 0 24px; transform: rotate(180deg); width: max-content; }
+.tour-card h3, .learning h3 { font-size: 31px; }
+.tour-card > p, .learning article p { color: #5d655b; line-height: 1.75; font-size: 14px; }
+.tour-card footer { margin-top: auto; border-top: 1px solid #c4beaf; padding-top: 18px; font-size: 9px; text-transform: uppercase; letter-spacing: .13em; display: flex; justify-content: space-between; }
+.tour-card footer a { font-size: 24px; color: var(--gold); }
+
+.about { display: grid; grid-template-columns: .9fr 1.1fr; gap: 9vw; background: var(--forest); color: var(--cream); align-items: center; }
+.portrait { position: relative; }
+.portrait img { aspect-ratio: 4/5; object-fit: cover; filter: sepia(.12) saturate(.75); }
+.portrait span { position: absolute; left: -20px; bottom: 25px; background: var(--gold); padding: 14px 22px; text-transform: uppercase; letter-spacing: .15em; font-size: 9px; }
+.about-copy > p:not(.eyebrow):not(.pull) { color: #b7c0b5; line-height: 1.9; }
+.pull { color: #cdbd9f; font-family: "Italiana", Georgia, serif; font-size: 29px; line-height: 1.45; margin: 28px 0; }
+blockquote { margin: 35px 0 0; padding: 24px 0 0 28px; border-top: 1px solid #4d5d50; border-left: 2px solid var(--gold); color: #d5d6cd; font-family: "Italiana", Georgia, serif; font-size: 21px; line-height: 1.6; }
+
+.learning { background: var(--paper); text-align: center; }
+.learning-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 55px; text-align: left; }
+.learning article { padding: 15px 45px; border-right: 1px solid #c8c1b2; }
+.learning article:last-child { border: 0; }
+.learning b { color: var(--gold); font-size: 11px; letter-spacing: .2em; }
+.learning h3 { margin: 23px 0 12px; }
+
+.faq { display: grid; grid-template-columns: .7fr 1.3fr; gap: 9vw; }
+.faq-list details { border-top: 1px solid #c9c3b7; }
+.faq-list details:last-child { border-bottom: 1px solid #c9c3b7; }
+.faq-list summary { padding: 25px 40px 25px 0; font-family: "Italiana", Georgia, serif; font-size: 22px; cursor: pointer; list-style: none; position: relative; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; position: absolute; right: 0; color: var(--gold); font-family: "DM Sans", Arial, sans-serif; }
+.faq-list details[open] summary::after { content: "−"; }
+.faq-list details p { color: #5d665c; line-height: 1.8; padding-right: 45px; }
+
+.booking { background: var(--deep); color: var(--cream); display: grid; grid-template-columns: 1fr 1fr; gap: 8vw; align-items: center; }
+.booking > img { border: 12px solid #263428; }
+.booking > div > p:not(.eyebrow) { color: #adb6ac; line-height: 1.8; }
+.booking small { color: #758076; text-transform: uppercase; letter-spacing: .16em; font-size: 8px; }
+.phone { border-bottom: 1px solid #596559; padding-bottom: 5px; }
+.site-footer { background: #071009; color: #9fa89f; padding: 42px 5vw; display: flex; justify-content: space-between; align-items: center; font-size: 9px; text-transform: uppercase; letter-spacing: .16em; }
+.site-footer p { margin: 0; }
+.footer-links { display: flex; flex-direction: column; gap: 8px; text-transform: none; letter-spacing: .03em; text-align: right; }
+
+@media (max-width: 900px) {
+  .site-header { height: 76px; padding: 0 22px; }
+  nav a:not(.outline) { display: none; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-copy { padding: 80px 7vw 60px; min-height: 600px; }
+  .motto { margin-top: 70px; }
+  .hero-image { min-height: 620px; }
+  .section { padding: 80px 7vw; }
+  .tour-grid, .about, .booking, .faq { grid-template-columns: 1fr; }
+  .learning-grid { grid-template-columns: 1fr; }
+  .learning article { border-right: 0; border-bottom: 1px solid #c8c1b2; padding: 30px 0; }
+  .section-heading { align-items: start; flex-direction: column; }
+  .portrait { max-width: 560px; }
+}
+
+@media (max-width: 560px) {
+  .logo { font-size: 10px; }
+  .logo b { width: 34px; height: 34px; }
+  .outline { padding: 11px; }
+  .hero h1 { font-size: 54px; }
+  .actions { align-items: stretch; flex-direction: column; }
+  .hero-image { min-height: 520px; }
+  .intro { padding: 75px 7vw; }
+  .intro h2 { font-size: 34px; }
+  .site-footer { flex-direction: column; align-items: flex-start; gap: 25px; }
+  .footer-links { text-align: left; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
